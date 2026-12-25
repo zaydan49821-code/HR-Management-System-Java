@@ -1,0 +1,7 @@
+package finalAd;
+
+public enum EmployeeStatus {
+    ACTIVE,
+    ON_LEAVE,
+    TERMINATED
+}
